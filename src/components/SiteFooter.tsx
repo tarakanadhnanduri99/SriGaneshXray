@@ -6,7 +6,7 @@ export function SiteFooter() {
       <div className="wrap">
         <div className="footer-top">
           <div className="footer-brand" style={{ display: "flex", alignItems: "center" }}>
-            <img src="/SRIGANESH.png" alt="Sri Ganesh Logo" style={{ height: "40px", width: "auto", borderRadius: "6px", marginRight: "12px" }} />
+            <img src="/footer-logo.png" alt="Sri Ganesh Logo" style={{ height: "40px", width: "auto", borderRadius: "6px", marginRight: "12px" }} />
             <span>Sri Ganesh X-Ray &amp; Allied Products</span>
           </div>
           <div className="footer-links">
